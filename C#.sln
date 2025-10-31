@@ -1,0 +1,68 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HelloWorld", "01-HelloWorld\HelloWorld.csproj", "{3A798C92-DA22-B784-11D5-249F2DEA19E6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataTypes", "02-DataTypes\DataTypes.csproj", "{884b7a5d-da31-4a31-bdf5-7bc73d6682a9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InputOutput", "03-InputOutput\InputOutput.csproj", "{8eef5392-15a3-4b10-b2b9-1a809084265f}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConditionalStatements", "04-ConditionalStatements\ConditionalStatements.csproj", "{231bd243-8b1c-4421-aa97-6bba50c6a68b}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LogicalOperators", "05-LogicalOperators\LogicalOperators.csproj", "{a7da2862-ff62-4d01-96c1-8ac1215458a2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArithmeticOperators", "06-ArithmeticOperators\ArithmeticOperators.csproj", "{1653235b-0e73-452d-9a6f-446b0155daa4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Switch-Case", "07-Switch-Case\Switch-Case.csproj", "{8e1c22b2-1d32-4e5b-992d-bab4ce9d7fa3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForLoop", "08-ForLoop\ForLoop.csproj", "{2d357aa7-9ff6-4f47-9af9-29568208fe2f}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhileLoop", "09-WhileLoop\WhileLoop.csproj", "{832b6772-cf84-427e-bf01-00a9a0ca489b}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Do-While", "10-Do-While\Do-While.csproj", "{37426928-edf7-4170-b8f7-f37dc553a4b8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Continue-Break", "11-Continue-Break\Continue-Break.csproj", "{8e9383e8-94b1-49b1-a5ce-d5b51e80639a}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "One-Dimensional-Arrays", "12-One-Dimensional-Arrays\One-Dimensional-Arrays.csproj", "{9e04558c-b595-4d08-8e02-d6fbcafdf25d}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Multi-Dimensional-Arrays", "13-Multi-Dimensional-Arrays\Multi-Dimensional-Arrays.csproj", "{f130fb27-564b-47e7-8691-f0a57c65a6a3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3D-Arrays", "14-3D-Arrays\3D-Arrays.csproj", "{c37c7e50-4422-4ee3-bcd1-7ce90727b4ba}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jagged-Arrays", "15-Jagged-Arrays\Jagged-Arrays.csproj", "{197adcb8-5d14-48a4-9f4c-bcc36ad17bbc}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "List", "16-List\List.csproj", "{9935d030-7438-4431-9269-185bd9655a8d}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dictionary", "17-Dictionary\Dictionary.csproj", "{e5f71a4b-ecdd-4555-9fa5-2cd95074e692}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Queue", "18-Queue\Queue.csproj", "{d7a3578f-7c50-43f7-b053-6dca8dde52a1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Stack", "19-Stack\Stack.csproj", "{2df41f0d-3712-44b7-a1cb-9c51ea85de52}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HashSet", "20-HashSet\HashSet.csproj", "{f70fb0ff-2c9d-4a11-97a8-b2537c336afa}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LinkedList", "21-LinkedList\LinkedList.csproj", "{1475ad67-13c2-469c-a175-e0f33a979111}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BubbleSort", "BubbleSort\BubbleSort.csproj", "{32012eaf-8781-4cdb-a562-a68f6eb0d9fa}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculator", "Calculator\Calculator.csproj", "{a31585c8-3f98-4062-a88d-4bfef3db26e6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3A798C92-DA22-B784-11D5-249F2DEA19E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A798C92-DA22-B784-11D5-249F2DEA19E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A798C92-DA22-B784-11D5-249F2DEA19E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A798C92-DA22-B784-11D5-249F2DEA19E6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {67EB8F8C-0197-492A-9D0D-3ADD1D28A690}
+	EndGlobalSection
+EndGlobal
